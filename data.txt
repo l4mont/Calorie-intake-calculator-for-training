@@ -1,0 +1,11 @@
+Name: PLuto
+Gender: M
+Weight (kg): 87
+Height (cm): 90
+Age: 19
+Activity Level: 3
+Goal: gain
+BMR: 1342.50 kcal/day
+TDEE: 2080.88 kcal/day
+Recommended Calorie Intake: 2580.88 kcal/day
+----------------------------------------
